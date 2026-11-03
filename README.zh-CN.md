@@ -8,10 +8,10 @@
 
 | 用途 | 版本与下载 | 状态 |
 |---|---|---|
-| 默认安装 | [0.1.9](https://github.com/AlexCh121/canvas-mcp-dist/releases/tag/v0.1.9) · [安装说明](releases/0.1.9/INSTALL.zh-CN.md)，由 [latest.json](latest.json) 指定 | 正式发布，当前默认版本 |
-| 历史版本 | [0.1.8](https://github.com/AlexCh121/canvas-mcp-dist/releases/tag/v0.1.8) | 保留供查阅和兼容核对 |
+| 默认安装 | [0.1.10](https://github.com/AlexCh121/canvas-mcp-dist/releases/tag/v0.1.10) · [安装说明](releases/0.1.10/INSTALL.zh-CN.md)，由 [latest.json](latest.json) 指定 | 正式发布，当前默认版本 |
+| 历史版本 | [0.1.9](https://github.com/AlexCh121/canvas-mcp-dist/releases/tag/v0.1.9) | 保留供查阅和兼容核对 |
 
-下方通用安装指令默认安装 0.1.9；客户偶发断连仍在追踪。使用你已获授权并登录的画布 URL，仓库不提供具体画布入口。
+下方通用安装指令默认安装 0.1.10；客户偶发断连仍在追踪。使用你已获授权并登录的画布 URL，仓库不提供具体画布入口。
 
 ## 使用条件
 
@@ -72,4 +72,8 @@ Bridge 保持运行时，如需重新生成配对码，可在另一个终端使�
 
 ## 0.1.9 配对复用与上传提示词
 
-默认安装已更新为 0.1.9。跨画布复用配对需要配套网页，上传名称和提示词需要配套 Canvas Service，由同事在本次发布当晚分别部署。安装客户端不代表服务已上线，详见 [0.1.9 发布说明](releases/0.1.9/RELEASE-NOTES.md)。
+跨画布复用配对需要配套网页，上传名称和提示词需要配套 Canvas Service，由同事在本次发布当晚分别部署。安装客户端不代表服务已上线，详见 [0.1.9 发布说明](releases/0.1.9/RELEASE-NOTES.md)。
+
+## 0.1.10 普通组与分镜组
+
+新增 6 个分组工具，共 48 个工具；需要配套网页、服务能力及分组开关，前后端另行部署。协作 B 画布仍禁用 MCP，包括默认使用该协议的新建画布。升级前停止旧 Bridge，安装后重启 MCP 客户端和 Bridge，保留原私有目录及准确 Origin。详见[发布说明](releases/0.1.10/RELEASE-NOTES.md)。

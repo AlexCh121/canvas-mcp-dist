@@ -1,0 +1,35 @@
+{
+  "version": "0.1.10",
+  "status": "release",
+  "archive": "qorigin-canvas-mcp-0.1.10.tgz",
+  "sha256": "4991e12351c451ececddd3a35a747eac5fda890d044c0f1624e58f25392feb0f",
+  "candidateSha256": "8f3d07a6c6201bf7230a3663e4cb641409d08677e4f17a3f05c84024b81692a3",
+  "runtimeFilesUnchangedFromDevCandidate": true,
+  "packagingChanges": [
+    "README.md",
+    "INSTALL.zh-CN.md"
+  ],
+  "toolCount": 48,
+  "sourceCommits": {
+    "canvas": "368aaee034d461fcf32a254abb56ee73ba9647e3",
+    "backend": "399d57934390cdaa7f5b69d09216ab92efd0cadd"
+  },
+  "matchingServicesDeployment": "Separate production rollout; group writes require flags. Collaboration B remains MCP-disabled.",
+  "runtimeHashes": {
+    "package/dist/config.js": "00e9055a374b32dfc0767f1c5ad3512ae150bcb501ff6855761bce851ad4af10",
+    "package/dist/connections.js": "d3107ed5928c6cf003ac62afcad05224f6971a6b1140e2081820d81e45ee0d64",
+    "package/dist/groups.js": "690bf4ce7140c68918371c0c7e177084b302bd025370dfd6436842915c207b90",
+    "package/dist/index.js": "3508eb8fc52cc7dfd779390f30f0a158e0c2c45e1267793604f21b1e0af25af5",
+    "package/dist/mcp.js": "2a0ee4543316d975aa17a3756360e2db2b7cc292aac4f095f3615d533732e76c",
+    "package/dist/server.js": "37e193a9d24f619cb9c17b4f941440a29863a07fa9dcc9e569e4baddb22239ab",
+    "package/dist/uploads.js": "5793cd0ebbda35fcc0c1e73cf52bf67922afaeec8cad10887d2f038dce045366",
+    "package/dist/workspaces.js": "cc03989bcff69f6ae31f6cbe8c3ac044fc467f40d59350ca28221d0c6c32efcf",
+    "package/schema/customer-tools.v0.1.10.json": "0ccbfa75269709245ae3b59b6ea8bf1c68cdcac236ee4c44525880fb3ce7ba42",
+    "package/schema/customer-tools.v0.1.5.json": "a27ff8fbda4c5462f01176dc300414fb770254451e0efe14ee8d175be5b8e929",
+    "package/schema/customer-tools.v0.1.6.json": "ec3494e5b5a98a0b93ec0dae3b645f6ba98ea4e4775524b549148903e4d71138",
+    "package/schema/customer-tools.v0.1.7.json": "b9141c7f3eba5d8088d1ffeb8d539274e511070983a10196fafaaee0ca8dfeed",
+    "package/schema/customer-tools.v0.1.8.json": "8629a62ccc4cedeb27d3df9abf9bb57d4c0246c8b42cfdea1c0098408558a40c",
+    "package/schema/customer-tools.v0.1.9.json": "ed049dc51a8dafbfc640d210d7e6d075c7e654ac0dc07ffedf71d1579406a4f9",
+    "package/package.json": "5a121a84a3448245cd1de0b06d7cac0d931a0d2faa624a482d6e03d2f091fc40"
+  }
+}

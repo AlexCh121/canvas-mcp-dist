@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.9",
-  "archive": "qorigin-canvas-mcp-0.1.9.tgz",
-  "checksumFile": "SHA256SUMS-0.1.9",
-  "sha256": "8a49a86693be96bb28d4c62bc7d7c8f5867d5e97d218597594897a36df4b56fa",
+  "version": "0.1.10",
+  "archive": "qorigin-canvas-mcp-0.1.10.tgz",
+  "checksumFile": "SHA256SUMS-0.1.10",
+  "sha256": "4991e12351c451ececddd3a35a747eac5fda890d044c0f1624e58f25392feb0f",
   "cli": "qorigin-canvas-mcp",
   "codexRegistration": "huihui-canvas",
   "nodeMajorMinimum": 22
