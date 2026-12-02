@@ -1,0 +1,28 @@
+{
+  "archive": "qorigin-canvas-mcp-0.1.14.tgz",
+  "sha256": "cfca3dc2d8ce8598c1515981d7de293195e6125d4a7961598f0cbad672ef9ca5",
+  "node": "22.19.0",
+  "npm": "10.9.3",
+  "checks": {
+    "isolatedTypeScriptBuild": "passed",
+    "isolatedNpmArchiveInstallationWithScriptsDisabled": "passed",
+    "stdioHandshakeVersion": "0.1.14",
+    "discoveredToolCount": 52,
+    "discoveredToolsEqualPublishedSchema": true,
+    "discoveredToolsEqualSource013Schema": true,
+    "completeAudioConfigurationFieldCount": 8,
+    "audioGenerationToolAbsent": true,
+    "aggregateArchiveChecksums": "passed, including all historical entries",
+    "releaseManifestVerification": "passed, prerelease=true",
+    "stablePointerVerification": "passed, unchanged at 0.1.10",
+    "whitespaceCheck": "passed"
+  },
+  "notRun": [
+    "new online business acceptance",
+    "visual inspection",
+    "full E2E regression",
+    "paid generation",
+    "production deployment or validation",
+    "long-duration disconnect or sleep testing"
+  ]
+}

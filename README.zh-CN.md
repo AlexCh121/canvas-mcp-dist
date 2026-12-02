@@ -9,6 +9,7 @@
 | 用途 | 版本与下载 | 状态 |
 |---|---|---|
 | 默认安装 | [0.1.10](https://github.com/AlexCh121/canvas-mcp-dist/releases/tag/v0.1.10) · [安装说明](releases/0.1.10/INSTALL.zh-CN.md)，由 [latest.json](latest.json) 指定 | 正式发布，当前默认版本 |
+| 最新候选版 | [0.1.14 安装说明](releases/0.1.14/INSTALL.zh-CN.md) · [发布说明](releases/0.1.14/RELEASE-NOTES.md) · [安装包](qorigin-canvas-mcp-0.1.14.tgz) · [校验](SHA256SUMS-0.1.14) | 预发布，需明确选择安装，稳定默认版不变 |
 | 历史版本 | [0.1.9](https://github.com/AlexCh121/canvas-mcp-dist/releases/tag/v0.1.9) | 保留供查阅和兼容核对 |
 
 下方通用安装指令默认安装 0.1.10；客户偶发断连仍在追踪。使用你已获授权并登录的画布 URL，仓库不提供具体画布入口。
