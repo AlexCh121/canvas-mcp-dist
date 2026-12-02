@@ -1,0 +1,16 @@
+{
+  "version": "0.1.14",
+  "sourceRepository": "https://gitee.com/qoriginai/tano-canvas",
+  "sourceCommit": "b42340b5ed759497f5cdae3862732cb0ca917a1d",
+  "sourceDirectory": "canvas-agent",
+  "lastSourceDirectoryCommit": "0d36ca350710aa491ee492529d3d61d5c94c26ab",
+  "implementationVersion": "0.1.13",
+  "distributionChanges": [
+    "Set package version and MCP handshake version to 0.1.14; no business-logic changes",
+    "Replace package README and Chinese installation guide with the public candidate guides",
+    "Exclude private DEV installation guides and include the freshly discovered 0.1.14 tool schema"
+  ],
+  "build": "npm run build && node scripts/export-customer-tools.mjs && npm pack",
+  "stableDefaultChanged": false,
+  "historicalAcceptanceIsNotNewArchiveAcceptance": true
+}

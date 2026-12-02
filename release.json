@@ -1,9 +1,9 @@
 {
-  "version": "0.1.10",
-  "archive": "qorigin-canvas-mcp-0.1.10.tgz",
-  "checksumFile": "SHA256SUMS-0.1.10",
-  "notesFile": "releases/0.1.10/RELEASE-NOTES.md",
-  "title": "huihui Infinite Canvas MCP v0.1.10",
-  "prerelease": false,
+  "version": "0.1.14",
+  "archive": "qorigin-canvas-mcp-0.1.14.tgz",
+  "checksumFile": "SHA256SUMS-0.1.14",
+  "notesFile": "releases/0.1.14/RELEASE-NOTES.md",
+  "title": "huihui Infinite Canvas MCP v0.1.14 (prerelease)",
+  "prerelease": true,
   "documentationOnly": false
 }
